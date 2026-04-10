@@ -1,0 +1,20 @@
+{
+  "project_name": "SMA_ARCHITECTURE_TEMPLATE",
+  "version": "1.0.0",
+  "contracts": [
+    {
+      "service": "ExampleService",
+      "method": "GET",
+      "endpoint": "/v1/example",
+      "request_params": {},
+      "response_structure": {
+        "status": "success",
+        "data": {
+          "id": "int",
+          "name": "string",
+          "created_at": "datetime"
+        }
+      }
+    }
+  ]
+}

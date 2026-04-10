@@ -1,0 +1,3 @@
+-- ARQUIVO DE MODELAGEM (AGBD)
+-- Cole aqui o DDL gerado pelo AGBD após a análise dos requisitos.
+-- Este arquivo serve como a ÚNICA fonte de verdade para a estrutura do banco.
